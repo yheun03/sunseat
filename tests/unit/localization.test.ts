@@ -19,12 +19,12 @@ test('both languages cover the same messages and interpolation values', () => {
 })
 
 test('language paths preserve the GitHub Pages project base', () => {
-  assert.equal(languagePath('/flight-shade/', 'en'), '/flight-shade/en/')
-  assert.equal(languagePath('/flight-shade/', 'ko'), '/flight-shade/')
+  assert.equal(languagePath('/sunseat/', 'en'), '/sunseat/en/')
+  assert.equal(languagePath('/sunseat/', 'ko'), '/sunseat/')
   assert.equal(languagePath('/', 'en'), '/en/')
-  assert.equal(languageFromPath('/flight-shade/en/'), 'en')
-  assert.equal(languageFromPath('/flight-shade/en'), 'en')
-  assert.equal(languageFromPath('/flight-shade/'), 'ko')
+  assert.equal(languageFromPath('/sunseat/en/'), 'en')
+  assert.equal(languageFromPath('/sunseat/en'), 'en')
+  assert.equal(languageFromPath('/sunseat/'), 'ko')
 })
 
 test('English time and duration keep airport local time without Korean units', () => {
@@ -35,7 +35,7 @@ test('English time and duration keep airport local time without Korean units', (
 })
 
 test('metadata links both actual locale pages and consolidates flight query URLs', () => {
-  const base = 'https://yheun03.github.io/flight-shade/'
+  const base = 'https://yheun03.github.io/sunseat/'
   for (const language of ['ko', 'en']) {
     const metadata = pageMetadata(language, base)
     assert.equal(metadata.canonical, language === 'en' ? `${base}en/` : base)

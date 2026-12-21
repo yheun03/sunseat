@@ -25,4 +25,4 @@
 ## Sources
 - [SunCalc 1.9.0](https://github.com/mourner/suncalc/tree/v1.9.0)
 - [Airport coordinates and time zones](https://github.com/mwgg/Airports)
-- [Project](https://github.com/yheun03/flight-shade)
+- [Project](https://github.com/yheun03/sunseat)

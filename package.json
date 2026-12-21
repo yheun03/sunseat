@@ -1,12 +1,12 @@
 {
-  "name": "flight-shade",
+  "name": "sunseat",
   "version": "1.0.0",
   "private": true,
   "description": "비행 경로와 출발 일시로 창가 좌석을 추천하고 결과를 링크와 PNG 이미지로 공유하는 Nuxt 4와 TypeScript 웹 앱",
-  "homepage": "https://yheun03.github.io/flight-shade/",
+  "homepage": "https://yheun03.github.io/sunseat/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yheun03/flight-shade.git"
+    "url": "https://github.com/yheun03/sunseat.git"
   },
   "keywords": [
     "flight",
@@ -25,7 +25,7 @@
     "dev": "nuxt dev --host 0.0.0.0",
     "build": "nuxt build",
     "generate": "nuxt generate",
-    "build:pages": "NUXT_APP_BASE_URL=/flight-shade/ NUXT_PUBLIC_SITE_URL=https://yheun03.github.io/flight-shade/ nuxt generate",
+    "build:pages": "NUXT_APP_BASE_URL=/sunseat/ NUXT_PUBLIC_SITE_URL=https://yheun03.github.io/sunseat/ nuxt generate",
     "check:build": "node scripts/check-build.ts",
     "preview": "nuxt preview",
     "typecheck": "nuxt typecheck",
@@ -36,7 +36,7 @@
     "test:unit": "node --test tests/unit/*.test.ts",
     "test:e2e": "playwright test",
     "deploy": "npm run build:pages && gh-pages -d .output/public --nojekyll",
-    "preview:pages": "NUXT_APP_BASE_URL=/flight-shade/ node scripts/preview-static.ts"
+    "preview:pages": "NUXT_APP_BASE_URL=/sunseat/ node scripts/preview-static.ts"
   },
   "dependencies": {
     "@fontsource-variable/pretendard": "5.2.2",

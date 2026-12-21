@@ -6,7 +6,7 @@ export default defineConfig({
   workers: 2,
   timeout: 30000,
   use: {
-    baseURL: 'http://127.0.0.1:4173/flight-shade/',
+    baseURL: 'http://127.0.0.1:4173/sunseat/',
     browserName: 'chromium',
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
@@ -15,7 +15,7 @@ export default defineConfig({
     command: process.env.CI
       ? 'npm run preview:pages'
       : 'npm run build:pages && npm run preview:pages',
-    url: 'http://127.0.0.1:4173/flight-shade/',
+    url: 'http://127.0.0.1:4173/sunseat/',
     reuseExistingServer: false,
     timeout: 60000,
   },

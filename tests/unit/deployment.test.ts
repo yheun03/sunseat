@@ -3,9 +3,9 @@ import assert from 'node:assert/strict'
 import { githubPagesTarget } from '../../app/utils/deployment.ts'
 
 test('GitHub project Pages retains the repository subpath', () => {
-  assert.deepEqual(githubPagesTarget('https://github.com/yheun03/flight-shade.git'), {
-    base: '/flight-shade/',
-    url: 'https://yheun03.github.io/flight-shade/',
+  assert.deepEqual(githubPagesTarget('https://github.com/yheun03/sunseat.git'), {
+    base: '/sunseat/',
+    url: 'https://yheun03.github.io/sunseat/',
   })
   assert.equal(githubPagesTarget('git@github.com:yheun03/renamed-repo.git').base, '/renamed-repo/')
 })

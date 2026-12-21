@@ -2,7 +2,7 @@
 
 비행 경로와 출발 일시로 태양의 위치를 계산해, 원하는 햇빛 조건에 맞는 창가 좌석을 추천하는 웹 앱입니다. 그늘, 햇빛, 일출, 일몰 중 선호를 선택하고 결과를 링크나 PNG 이미지로 공유할 수 있습니다.
 
-[한국어 서비스](https://yheun03.github.io/flight-shade/) | [English](https://yheun03.github.io/flight-shade/en/)
+[한국어 서비스](https://yheun03.github.io/sunseat/) | [English](https://yheun03.github.io/sunseat/en/)
 
 ## 주요 기능
 
@@ -80,7 +80,7 @@ npm run test:e2e
 
 ### GitHub Pages 배포
 
-서비스 주소는 [yheun03.github.io/flight-shade](https://yheun03.github.io/flight-shade/)입니다. `build:pages`가 Nuxt의 baseURL과 공개 사이트 주소를 지정하고 `.output/public/`에 정적 파일을 생성합니다.
+서비스 주소는 [yheun03.github.io/flight-shade](https://yheun03.github.io/sunseat/)입니다. `build:pages`가 Nuxt의 baseURL과 공개 사이트 주소를 지정하고 `.output/public/`에 정적 파일을 생성합니다.
 
 1. 저장소의 **Settings → Pages → Build and deployment → Source**를 **GitHub Actions**로 선택합니다.
 2. `main`에 push하면 **Deploy Flight Shade to GitHub Pages** 워크플로가 테스트, 빌드와 정적 HTML 검사를 실행한 뒤 배포합니다. 수동 실행도 지원합니다.
@@ -91,7 +91,7 @@ npm run test:e2e
 npm run build:pages
 npm run check:build
 npm run preview:pages
-# http://127.0.0.1:4173/flight-shade/
+# http://127.0.0.1:4173/sunseat/
 ```
 
 `npm run deploy`는 `gh-pages` 브랜치에 직접 배포하는 대안입니다. 이 경우 Pages 소스를 **Deploy from a branch → gh-pages / (root)**로 설정하고 Git push 인증을 준비해야 합니다. Actions 배포와 직접 배포 중 한 방식을 선택하세요.
@@ -99,7 +99,7 @@ npm run preview:pages
 ## 공유 URL
 
 ```text
-https://yheun03.github.io/flight-shade/?from=ICN&to=KIX&date=2026-12-03&time=14%3A50&duration=85&preference=shade
+https://yheun03.github.io/sunseat/?from=ICN&to=KIX&date=2026-12-03&time=14%3A50&duration=85&preference=shade
 ```
 
 - `from`, `to`: IATA 공항 코드
@@ -108,7 +108,7 @@ https://yheun03.github.io/flight-shade/?from=ICN&to=KIX&date=2026-12-03&time=14%
 - `duration`: 비행시간, 15~1440분
 - `preference`: `shade`, `sun`, `sunrise`, `sunset`. 생략하면 `shade`
 
-영어 주소는 `/flight-shade/en/`이며 언어 전환 시 항공편 정보를 유지합니다. 위 날짜와 시간은 주소 형식을 설명하기 위한 예시입니다. 일반 접속의 기본 일시를 고정하지 않습니다.
+영어 주소는 `/sunseat/en/`이며 언어 전환 시 항공편 정보를 유지합니다. 위 날짜와 시간은 주소 형식을 설명하기 위한 예시입니다. 일반 접속의 기본 일시를 고정하지 않습니다.
 
 계산은 공항의 IANA 시간대를 사용합니다. 서머타임으로 존재하지 않는 시간은 오류로 표시하고, 반복되는 시간은 먼저 도래하는 시각을 선택합니다. 쿼리 파라미터와 언어별 정적 HTML을 사용하므로 별도 서버의 경로 재작성 설정이 필요하지 않습니다.
 
@@ -127,7 +127,7 @@ https://yheun03.github.io/flight-shade/?from=ICN&to=KIX&date=2026-12-03&time=14%
 
 한국어 `/`와 영어 `/en/`를 Nuxt generate로 미리 렌더링합니다. 언어별 title, description, canonical, hreflang, Open Graph와 WebApplication JSON-LD를 제공하며 `sitemap.xml`, `robots.txt`, `llms.txt`를 생성합니다. 개별 항공편 URL의 canonical은 해당 언어의 기본 주소로 통합합니다.
 
-계산 방법과 한계는 헤더의 이용 안내에서 확인할 수 있습니다. `llms.txt`는 서비스 설명용 보조 문서이며 검색 노출이나 AI 인용을 보장하지 않습니다. 프로젝트 Pages의 `/flight-shade/robots.txt`는 도메인 루트의 `/robots.txt`와 다릅니다.
+계산 방법과 한계는 헤더의 이용 안내에서 확인할 수 있습니다. `llms.txt`는 서비스 설명용 보조 문서이며 검색 노출이나 AI 인용을 보장하지 않습니다. 프로젝트 Pages의 `/sunseat/robots.txt`는 도메인 루트의 `/robots.txt`와 다릅니다.
 
 키보드 조작, combobox 상태, 입력 오류 연결, 결과 갱신 알림, 포커스 표시, 모바일 시트의 포커스 제한과 복귀, 고대비 및 reduced-motion 스타일을 제공합니다. 브라우저 기본 날짜와 시간 선택기의 언어는 기기 설정을 따릅니다.
 

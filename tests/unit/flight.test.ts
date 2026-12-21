@@ -83,7 +83,7 @@ test('same airport and invalid durations are rejected', () => {
 
 test('share URL restores exactly the same result independent of host', () => {
   const original = calculateFlight(input)
-  const url = flightUrl(original, 'https://example.com/flight-shade/?old=1#test')
+  const url = flightUrl(original, 'https://example.com/sunseat/?old=1#test')
   const params = readFlightParams(url)
   assert.deepEqual(params, {
     from: 'ICN',
@@ -100,7 +100,7 @@ test('share URL restores exactly the same result independent of host', () => {
   assert.deepEqual(restored.percentages, original.percentages)
   assert.equal(restored.recommendation, original.recommendation)
   assert.equal(restored.departure.getTime(), original.departure.getTime())
-  assert.equal(new URL(url).pathname, '/flight-shade/')
+  assert.equal(new URL(url).pathname, '/sunseat/')
   assert.equal(new URL(url).hash, '')
 })
 
@@ -239,7 +239,7 @@ test('shared flight restores sunrise and sunset across local calendar days', () 
     time: '20:00',
     duration: 420,
   })
-  const params = readFlightParams(flightUrl(flight, 'https://example.com/flight-shade/'))
+  const params = readFlightParams(flightUrl(flight, 'https://example.com/sunseat/'))
   const restored = calculateFlight({
     ...params,
     from: airport(params.from),
@@ -304,14 +304,14 @@ test('flights without the requested sunrise or sunset have no recommendation for
 test('all preferences round-trip through English share URLs and restore their result', () => {
   for (const preference of FLIGHT_PREFERENCES) {
     const flight = calculateFlight({ ...input, time: '16:00', preference })
-    const url = flightUrl(flight, 'https://example.com/flight-shade/en/')
+    const url = flightUrl(flight, 'https://example.com/sunseat/en/')
     const params = readFlightParams(url)
     const restored = calculateFlight({
       ...params,
       from: airport(params.from),
       to: airport(params.to),
     })
-    assert.equal(new URL(url).pathname, '/flight-shade/en/')
+    assert.equal(new URL(url).pathname, '/sunseat/en/')
     assert.equal(restored.preference, preference)
     assert.equal(restored.recommendation, flight.recommendation)
     assert.deepEqual(restored.targetEvent, flight.targetEvent)

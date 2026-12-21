@@ -88,7 +88,7 @@ test('language navigation and browser history retain the shared flight', async (
   )
   await expect(page.locator('#seat-preference')).toHaveValue('sunset')
   await page.getByRole('button', { name: 'English', exact: true }).click()
-  await expect(page).toHaveURL(/\/flight-shade\/en\/\?from=SFO/)
+  await expect(page).toHaveURL(/\/sunseat\/en\/\?from=SFO/)
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')
   await expect(page.locator('#from-airport')).toHaveValue('SFO')
   await expect(page.locator('#to-airport')).toHaveValue('LHR')
