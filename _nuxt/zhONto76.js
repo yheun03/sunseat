@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{I as e,P as t,w as n}from"#entry";import{t as r}from"./BmP83cE4.js";var i={},a={class:`app-shell`};function o(r,i){return t(),n(`div`,a,[e(r.$slots,`default`)])}var s=r(i,[[`render`,o]]);export{s as default};

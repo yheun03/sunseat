@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{P as e,S as t}from"#entry";import{t as n}from"./ILbtFL3z.js";import{t as r}from"./BmP83cE4.js";var i={};function a(r,i){return e(),t(n)}var o=r(i,[[`render`,a]]);export{o as default};

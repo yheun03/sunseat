@@ -3,8 +3,7 @@
 > Choose a left or right airplane window seat for shade, sunshine, sunrise or sunset.
 
 ## App
-- [한국어](https://yheun03.github.io/flight-shade/)
-- [English](https://yheun03.github.io/flight-shade/en/)
+
 
 ## How it works
 - Enter IATA airport codes, the departure airport's local date and time, and flight duration.
@@ -26,4 +25,4 @@
 ## Sources
 - [SunCalc 1.9.0](https://github.com/mourner/suncalc/tree/v1.9.0)
 - [Airport coordinates and time zones](https://github.com/mwgg/Airports)
-- [Project](https://github.com/yheun03/flight-shade)
+- [Project](https://github.com/yheun03/sunseat)
