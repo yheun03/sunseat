@@ -52,7 +52,7 @@ Nuxt 4.7.1, Vue 3, strict TypeScript와 SCSS로 작성한 프로젝트입니다.
 
 ### 로컬 실행
 
-Node.js 26 이상이 필요하며 `.nvmrc`는 검증한 최신 안정 버전 26.15.0으로 고정합니다.
+Node.js 24.19.0을 사용하며 `.nvmrc`도 같은 버전으로 고정합니다.
 
 ```sh
 nvm install
