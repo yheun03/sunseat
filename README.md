@@ -80,10 +80,15 @@ npm run test:e2e
 
 ### GitHub Pages 배포
 
-서비스 주소는 [yheun03.github.io/flight-shade](https://yheun03.github.io/sunseat/)입니다. `build:pages`가 Nuxt의 baseURL과 공개 사이트 주소를 지정하고 `.output/public/`에 정적 파일을 생성합니다.
+서비스 주소는 [Sunseat](https://yheun03.github.io/sunseat/)입니다. `build:pages`가 Nuxt의 baseURL과 공개 사이트 주소를 지정하고 `.output/public/`에 정적 파일을 생성합니다.
 
-1. 저장소의 **Settings → Pages → Build and deployment → Source**를 **GitHub Actions**로 선택합니다.
-2. `main`에 push하면 **Deploy Flight Shade to GitHub Pages** 워크플로가 테스트, 빌드와 정적 HTML 검사를 실행한 뒤 배포합니다. 수동 실행도 지원합니다.
+현재 Pages는 **Deploy from a branch → gh-pages / (root)** 방식입니다. 기존 환경 보호 규칙도 gh-pages 브랜치만 허용합니다. main push와 수동 실행의 **Verify Sunseat** workflow는 타입, 린트, 단위 테스트, 정적 HTML과 브라우저 검사만 수행합니다.
+
+실제 게시에는 Git push 인증을 준비하고 아래 명령을 사용합니다.
+
+```sh
+npm run deploy
+```
 
 배포 경로를 로컬에서 확인하려면 다음 명령을 사용합니다.
 
@@ -93,8 +98,6 @@ npm run check:build
 npm run preview:pages
 # http://127.0.0.1:4173/sunseat/
 ```
-
-`npm run deploy`는 `gh-pages` 브랜치에 직접 배포하는 대안입니다. 이 경우 Pages 소스를 **Deploy from a branch → gh-pages / (root)**로 설정하고 Git push 인증을 준비해야 합니다. Actions 배포와 직접 배포 중 한 방식을 선택하세요.
 
 ## 공유 URL
 
